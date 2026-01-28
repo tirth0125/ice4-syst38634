@@ -11,6 +11,6 @@ package com.mycompany.projecttirth;
 public class ProjectTirth {
 
     public static void main(String[] args) {
-        System.out.println("Hello Feature Branch");
+        System.out.println("Hello Feature 2 Branch");
     }
 }
